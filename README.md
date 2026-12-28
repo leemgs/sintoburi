@@ -1,4 +1,8 @@
 # What is Sintoburi?
+
+## Repository status
+
+This branch preserves the original traditional-market project proposal. It currently contains only this README: the Raspberry Pi, motion sensor, PHP/HTML, and Python components discussed below are plans, not checked-in implementations. No build or run command is available until those sources and hardware specifications are added.
 It is to help sellers that have to earn money in the traditional market.
 
 # Participation motive
